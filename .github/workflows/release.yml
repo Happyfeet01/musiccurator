@@ -2,6 +2,11 @@ name: Build and sign MusicCurator release
 
 on:
   workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish signed GitHub release'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: &release_paths
@@ -91,7 +96,7 @@ jobs:
 
   release:
     needs: build
-    if: github.repository == 'Happyfeet01/musiccurator' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.repository == 'Happyfeet01/musiccurator' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.publish == true
     runs-on: ubuntu-24.04
     permissions:
       contents: write
