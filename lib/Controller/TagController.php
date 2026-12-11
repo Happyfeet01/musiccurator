@@ -104,7 +104,7 @@ class TagController extends Controller {
 			$before = $this->tagReader->read($node);
 			$backup = [];
 			foreach (array_keys($updates) as $field) {
-				$backup[$field] = (string)($before[$field] ?? '');
+				$backup[$field] = $before[$field] ?? '';
 			}
 
 			$this->logger->info('MusicCurator MP3 metadata write started', [
@@ -117,7 +117,7 @@ class TagController extends Controller {
 			$result = $this->tagWriter->writeMp3($node, $updates);
 			$after = $this->tagReader->read($node);
 			foreach ($updates as $field => $expected) {
-				$actual = trim((string)($after[$field] ?? ''));
+				$actual = trim($after[$field] ?? '');
 				if ($field === 'year') {
 					$expected = $this->normalizedYear($expected);
 					$actual = $this->normalizedYear($actual);

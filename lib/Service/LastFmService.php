@@ -89,8 +89,11 @@ class LastFmService {
 			}
 
 			$score = $this->score($title, $artist, $candidateTitle, $candidateArtist, $index);
+			// Preserve existing synthetic IDs; this digest is not used for authentication or integrity.
+			/** @psalm-suppress WeakHash */
+			$id = (string)($match['mbid'] ?? '') ?: 'lastfm:' . sha1($candidateArtist . "\0" . $candidateTitle);
 			$results[] = [
-				'id' => (string)($match['mbid'] ?? '') ?: 'lastfm:' . sha1($candidateArtist . "\0" . $candidateTitle),
+				'id' => $id,
 				'title' => $candidateTitle,
 				'artist' => $candidateArtist,
 				'album' => $album,

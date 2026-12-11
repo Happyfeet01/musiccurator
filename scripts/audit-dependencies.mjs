@@ -79,6 +79,12 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     console.log('Runtime npm audit counts:', JSON.stringify(runtime.metadata?.vulnerabilities))
     for (const id of result.accepted) console.log(`Temporary dev-tool exception until ${policy.expires}: ${id}`)
     if (result.errors.length) {
+      for (const [name, finding] of Object.entries(full.vulnerabilities)) {
+        for (const via of finding.via ?? []) {
+          if (typeof via === 'string') continue
+          console.error(`Advisory details: ${name}: ${via.title} (${via.url}); affected range: ${via.range}; fix: ${JSON.stringify(finding.fixAvailable)}`)
+        }
+      }
       for (const error of result.errors) console.error(error)
       process.exitCode = 1
     } else {

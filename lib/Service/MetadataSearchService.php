@@ -76,7 +76,7 @@ class MetadataSearchService {
 				return array_map(static fn (array $row): array => $row + [
 					'genre' => '',
 					'source' => 'MusicBrainz',
-					'sourceUrl' => isset($row['id']) && $row['id'] !== '' ? 'https://musicbrainz.org/recording/' . rawurlencode((string)$row['id']) : '',
+					'sourceUrl' => $row['id'] !== '' ? 'https://musicbrainz.org/recording/' . rawurlencode($row['id']) : '',
 				], $rows);
 			}, $results, $providers);
 		} else {

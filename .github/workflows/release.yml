@@ -32,7 +32,7 @@ jobs:
     outputs:
       version: ${{ steps.metadata.outputs.version }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
 
@@ -86,7 +86,7 @@ jobs:
         if: github.event_name == 'pull_request'
         run: bash .github/scripts/musiccurator-occ.sh "$RUNNER_TEMP/stage" check-tools
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: unsigned-musiccurator-${{ github.run_id }}
           path: ${{ runner.temp }}/unsigned/
@@ -104,7 +104,7 @@ jobs:
       VERSION: ${{ needs.build.outputs.version }}
       GH_REPO: ${{ github.repository }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
 

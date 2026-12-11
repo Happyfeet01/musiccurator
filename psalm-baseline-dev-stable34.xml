@@ -329,9 +329,6 @@
       <code><![CDATA[is_array($backups) ? array_values(array_filter($backups, 'is_array')) : []]]></code>
       <code><![CDATA[list<array<string, mixed>>]]></code>
     </MixedReturnTypeCoercion>
-    <PossiblyUndefinedArrayOffset>
-      <code><![CDATA[$flags[$field]]]></code>
-    </PossiblyUndefinedArrayOffset>
     <UnusedClass>
       <code><![CDATA[TagController]]></code>
     </UnusedClass>
@@ -599,7 +596,6 @@
     <MixedArrayAccess>
       <code><![CDATA[$data['results']['trackmatches']['track']]]></code>
       <code><![CDATA[$track['album']]]></code>
-      <code><![CDATA[$track['toptags']]]></code>
       <code><![CDATA[$track['toptags']['tag']]]></code>
     </MixedArrayAccess>
     <MixedAssignment>
@@ -647,9 +643,6 @@
       <code><![CDATA[__construct]]></code>
       <code><![CDATA[search]]></code>
     </PossiblyUnusedMethod>
-    <RedundantCastGivenDocblockType>
-      <code><![CDATA[(string)$row['id']]]></code>
-    </RedundantCastGivenDocblockType>
     <ReferenceConstraintViolation>
       <code><![CDATA[$results]]></code>
     </ReferenceConstraintViolation>
@@ -716,9 +709,6 @@
       <code><![CDATA[array<string, mixed>]]></code>
       <code><![CDATA[is_array($data) ? $data : []]]></code>
     </MixedReturnTypeCoercion>
-    <PossiblyNullIterator>
-      <code><![CDATA[$secondaryTypes]]></code>
-    </PossiblyNullIterator>
     <PossiblyUnusedMethod>
       <code><![CDATA[__construct]]></code>
       <code><![CDATA[releaseGroupGenre]]></code>
