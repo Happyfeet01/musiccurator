@@ -80,14 +80,6 @@ jobs:
           PSALM_BASELINE: psalm-baseline-${{ matrix.ocp-version }}.xml
         run: composer run psalm -- --monochrome --no-progress --output-format=github --use-baseline="$PSALM_BASELINE"
 
-      - name: Diagnose obsolete baseline entries (maintenance only)
-        if: failure() && github.head_ref == 'release/1.6.8-dependency-maintenance'
-        env:
-          PSALM_BASELINE: psalm-baseline-${{ matrix.ocp-version }}.xml
-        run: |
-          composer run psalm -- --monochrome --no-progress --use-baseline="$PSALM_BASELINE" --update-baseline || true
-          git --no-pager diff -- "$PSALM_BASELINE"
-
 
   summary:
     runs-on: ubuntu-latest

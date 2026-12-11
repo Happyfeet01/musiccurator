@@ -488,7 +488,6 @@
     <MixedArrayAccess>
       <code><![CDATA[$data['results']['trackmatches']['track']]]></code>
       <code><![CDATA[$track['album']]]></code>
-      <code><![CDATA[$track['toptags']]]></code>
       <code><![CDATA[$track['toptags']['tag']]]></code>
     </MixedArrayAccess>
     <MixedAssignment>
