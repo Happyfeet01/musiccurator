@@ -13,6 +13,7 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 - Pass the Psalm thread count only once in the static analysis workflow.
 - Declare the existing mbstring runtime requirement, resolve redundant metadata checks, and remove obsolete static-analysis baseline entries.
 - Include direct npm advisory details in security audit logs without relaxing the dependency policy.
+- Update minimatch to 11.0.10, cross-spawn to 7.1.2 and fast-xml-parser to 5.12.1; resolve the related transitive dependencies without adding audit exceptions.
 
 ## [1.6.7] - Unreleased
 

@@ -38,6 +38,8 @@
     "npm": "^11.3.0"
   },
   "overrides": {
-    "minimatch": "11.0.1"
+    "minimatch": "11.0.10",
+    "cross-spawn": "7.1.2",
+    "fast-xml-parser": "5.12.1"
   }
 }
