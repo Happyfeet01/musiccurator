@@ -24,6 +24,7 @@ use Throwable;
  * @psalm-suppress MissingDependency The OCP SDK omits IRootFolder's legacy OC\Hooks\Emitter parent.
  */
 final class ProgressController extends Controller {
+	/** @psalm-suppress MissingDependency The OCP SDK omits IRootFolder's legacy OC\Hooks\Emitter parent. */
 	public function __construct(
 		string $appName,
 		IRequest $request,

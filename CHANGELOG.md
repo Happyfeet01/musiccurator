@@ -11,6 +11,7 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 - Update frontend dependencies, isolated PHP development tools and GitHub Actions (Dependabot #91–#97).
 - Pass the Psalm thread count only once in the static analysis workflow.
+- Declare the existing mbstring runtime requirement, resolve redundant metadata checks, and remove obsolete static-analysis baseline entries.
 - Include direct npm advisory details in security audit logs without relaxing the dependency policy.
 
 ## [1.6.7] - Unreleased
