@@ -487,6 +487,7 @@
     </MixedArgumentTypeCoercion>
     <MixedArrayAccess>
       <code><![CDATA[$data['results']['trackmatches']['track']]]></code>
+      <code><![CDATA[$track['album']]]></code>
       <code><![CDATA[$track['toptags']]]></code>
       <code><![CDATA[$track['toptags']['tag']]]></code>
     </MixedArrayAccess>
@@ -535,9 +536,6 @@
       <code><![CDATA[__construct]]></code>
       <code><![CDATA[search]]></code>
     </PossiblyUnusedMethod>
-    <RedundantCastGivenDocblockType>
-      <code><![CDATA[(string)$row['id']]]></code>
-    </RedundantCastGivenDocblockType>
     <ReferenceConstraintViolation>
       <code><![CDATA[$results]]></code>
     </ReferenceConstraintViolation>
