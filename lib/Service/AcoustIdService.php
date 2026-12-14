@@ -198,7 +198,7 @@ class AcoustIdService {
 		return '';
 	}
 
-	/** @param array<int, mixed>|null $artists */
+	/** @param array<array-key, mixed>|null $artists */
 	private function artistsToString(?array $artists): string {
 		$names = [];
 		foreach ($artists ?? [] as $artist) {

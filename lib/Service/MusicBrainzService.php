@@ -215,7 +215,7 @@ class MusicBrainzService {
 	 * later compilation. If an album tag already exists, that explicit album is
 	 * still the strongest signal.
 	 *
-	 * @param array<int, mixed> $releases
+	 * @param array<array-key, mixed> $releases
 	 * @return array<string, mixed>
 	 */
 	private function bestRelease(array $releases, string $preferredAlbum, string $recordingTitle): array {
@@ -278,7 +278,7 @@ class MusicBrainzService {
 	}
 
 	/**
-	 * @param array<int, mixed> $credit
+	 * @param array<array-key, mixed> $credit
 	 */
 	private function artistCreditToString(array $credit): string {
 		$value = '';
