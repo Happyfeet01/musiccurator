@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="7.3.0@6480ee65f252d9829b0c5a49d44c1fa263babfa2">
+<files psalm-version="7.32.0@0546e888bebe791d075030b5802c9ccc8db314ba">
   <file src="lib/AppInfo/Application.php">
     <ClassMustBeFinal>
       <code><![CDATA[Application]]></code>
@@ -134,7 +134,6 @@
     </MixedArgument>
     <MixedAssignment>
       <code><![CDATA[$changes]]></code>
-      <code><![CDATA[$changes]]></code>
       <code><![CDATA[$userFolder]]></code>
       <code><![CDATA[$userFolder]]></code>
     </MixedAssignment>
@@ -231,7 +230,6 @@
     </MixedArgumentTypeCoercion>
     <MixedAssignment>
       <code><![CDATA[$decoded]]></code>
-      <code><![CDATA[$entries]]></code>
       <code><![CDATA[$entry]]></code>
       <code><![CDATA[$userFolder]]></code>
     </MixedAssignment>
@@ -310,13 +308,8 @@
       <code><![CDATA[$this->rootFolder]]></code>
       <code><![CDATA[private]]></code>
     </MissingDependency>
-    <MixedArgument>
-      <code><![CDATA[$before]]></code>
-    </MixedArgument>
     <MixedAssignment>
       <code><![CDATA[$backups]]></code>
-      <code><![CDATA[$before]]></code>
-      <code><![CDATA[$changes]]></code>
       <code><![CDATA[$userFolder]]></code>
     </MixedAssignment>
     <MixedMethodCall>
@@ -373,28 +366,8 @@
     <InvalidOperand>
       <code><![CDATA[((float)($row['score'] ?? 0)) * 100]]></code>
     </InvalidOperand>
-    <MixedArgument>
-      <code><![CDATA[$artists]]></code>
-      <code><![CDATA[$recordings]]></code>
-      <code><![CDATA[$releaseArtists]]></code>
-      <code><![CDATA[$rows]]></code>
-    </MixedArgument>
-    <MixedArrayAccess>
-      <code><![CDATA[$releaseGroups[0]]]></code>
-      <code><![CDATA[$release['artists']]]></code>
-      <code><![CDATA[$releases[0]]]></code>
-    </MixedArrayAccess>
     <MixedAssignment>
       <code><![CDATA[$artist]]></code>
-      <code><![CDATA[$artists]]></code>
-      <code><![CDATA[$recording]]></code>
-      <code><![CDATA[$recordings]]></code>
-      <code><![CDATA[$release]]></code>
-      <code><![CDATA[$releaseArtists]]></code>
-      <code><![CDATA[$releaseGroup]]></code>
-      <code><![CDATA[$releaseGroups]]></code>
-      <code><![CDATA[$releases]]></code>
-      <code><![CDATA[$rows]]></code>
     </MixedAssignment>
     <MixedReturnTypeCoercion>
       <code><![CDATA[$data]]></code>
@@ -531,24 +504,13 @@
       <code><![CDATA[$score / 100]]></code>
       <code><![CDATA[($score / 100) * $maximum]]></code>
       <code><![CDATA[92 - ($index * 5)]]></code>
-      <code><![CDATA[is_array($details['genres'] ?? null) ? $details['genres'] : []]]></code>
-      <code><![CDATA[is_array($details['styles'] ?? null) ? $details['styles'] : []]]></code>
-      <code><![CDATA[is_array($row['genre'] ?? null) ? $row['genre'] : []]]></code>
-      <code><![CDATA[is_array($row['style'] ?? null) ? $row['style'] : []]]></code>
     </InvalidOperand>
     <MissingClassConstType>
       <code><![CDATA[RETRYABLE_STATUS_CODES = [429, 500, 502, 503, 504]]]></code>
     </MissingClassConstType>
-    <MixedArgument>
-      <code><![CDATA[$rows]]></code>
-      <code><![CDATA[is_array($details['artists'] ?? null) ? $details['artists'] : []]]></code>
-      <code><![CDATA[is_array($details['images'] ?? null) ? $details['images'] : []]]></code>
-      <code><![CDATA[is_array($details['tracklist'] ?? null) ? $details['tracklist'] : []]]></code>
-    </MixedArgument>
     <MixedAssignment>
       <code><![CDATA[$artist]]></code>
       <code><![CDATA[$data]]></code>
-      <code><![CDATA[$rows]]></code>
     </MixedAssignment>
     <MixedReturnTypeCoercion>
       <code><![CDATA[array<string, mixed>]]></code>
@@ -595,14 +557,10 @@
     </MixedArgumentTypeCoercion>
     <MixedArrayAccess>
       <code><![CDATA[$data['results']['trackmatches']['track']]]></code>
-      <code><![CDATA[$track['album']]]></code>
-      <code><![CDATA[$track['toptags']['tag']]]></code>
     </MixedArrayAccess>
     <MixedAssignment>
-      <code><![CDATA[$albumInfo]]></code>
       <code><![CDATA[$data]]></code>
       <code><![CDATA[$tag]]></code>
-      <code><![CDATA[$track]]></code>
     </MixedAssignment>
     <MixedReturnTypeCoercion>
       <code><![CDATA[array<string, mixed>]]></code>
@@ -681,27 +639,9 @@
     <MissingClassConstType>
       <code><![CDATA[RETRYABLE_STATUS_CODES = [429, 502, 503, 504]]]></code>
     </MissingClassConstType>
-    <MixedArgument>
-      <code><![CDATA[$artistCredit]]></code>
-      <code><![CDATA[$releaseArtistCredit]]></code>
-      <code><![CDATA[is_array($recording['releases'] ?? null) ? $recording['releases'] : []]]></code>
-    </MixedArgument>
-    <MixedArrayAccess>
-      <code><![CDATA[$releaseGroup['secondary-types']]]></code>
-    </MixedArrayAccess>
     <MixedAssignment>
-      <code><![CDATA[$artistCredit]]></code>
       <code><![CDATA[$data]]></code>
-      <code><![CDATA[$genres]]></code>
-      <code><![CDATA[$media]]></code>
-      <code><![CDATA[$recordings]]></code>
-      <code><![CDATA[$releaseArtistCredit]]></code>
-      <code><![CDATA[$releaseGroup]]></code>
-      <code><![CDATA[$releaseGroup]]></code>
       <code><![CDATA[$secondaryType]]></code>
-      <code><![CDATA[$secondaryTypes]]></code>
-      <code><![CDATA[$track]]></code>
-      <code><![CDATA[$tracks]]></code>
     </MixedAssignment>
     <MixedReturnTypeCoercion>
       <code><![CDATA[$best]]></code>
@@ -786,7 +726,6 @@
       <code><![CDATA[private]]></code>
     </MissingDependency>
     <MixedAssignment>
-      <code><![CDATA[$playlists]]></code>
       <code><![CDATA[$userFolder]]></code>
     </MixedAssignment>
     <MixedMethodCall>
