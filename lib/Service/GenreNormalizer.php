@@ -10,7 +10,7 @@ final class GenreNormalizer {
 	 * useful library genres. Provider order is significant: the first useful
 	 * label wins.
 	 *
-	 * @param array<int, mixed> $values
+	 * @param array<array-key, mixed> $values
 	 */
 	public static function normalize(array $values): string {
 		foreach (self::flatten($values) as $raw) {
@@ -28,7 +28,7 @@ final class GenreNormalizer {
 		return '';
 	}
 
-	/** @param array<int, mixed> $values
+	/** @param array<array-key, mixed> $values
 	 * @return list<string>
 	 */
 	private static function flatten(array $values): array {

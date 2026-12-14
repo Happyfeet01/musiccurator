@@ -5,6 +5,13 @@ All notable changes to MusicCurator will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.9] - Unreleased
+
+### Changed
+
+- Update isolated PHP development tools and frontend build dependencies (Dependabot #99 and #100).
+- Align the array key annotations in metadata provider input helpers with the values they accept.
+
 ## [1.6.8] - Unreleased
 
 ### Changed

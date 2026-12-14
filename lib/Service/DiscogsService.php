@@ -155,7 +155,7 @@ class DiscogsService {
 		return [trim((string)$parts[0]), trim((string)$parts[1])];
 	}
 
-	/** @param array<int, mixed> $artists */
+	/** @param array<array-key, mixed> $artists */
 	private function artistsToString(array $artists): string {
 		$names = [];
 		foreach ($artists as $artist) {
@@ -166,7 +166,7 @@ class DiscogsService {
 		return implode(', ', array_filter($names));
 	}
 
-	/** @param array<int, mixed> $images */
+	/** @param array<array-key, mixed> $images */
 	private function detailArtwork(array $images): string {
 		foreach ($images as $image) {
 			if (!is_array($image)) {
@@ -187,7 +187,7 @@ class DiscogsService {
 		return str_starts_with($url, 'https://') ? $url : '';
 	}
 
-	/** @param array<int, mixed> $tracklist
+	/** @param array<array-key, mixed> $tracklist
 	 * @return array{0: string, 1: string}
 	 */
 	private function bestTrack(array $tracklist, string $wantedTitle): array {
