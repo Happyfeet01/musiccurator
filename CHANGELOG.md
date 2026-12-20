@@ -5,6 +5,12 @@ All notable changes to MusicCurator will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.10] - Unreleased
+
+### Security
+
+- Update the shared runtime and development dependency `semver` to 7.8.6 to address CVE-2026-137201 (GHSA-rfgr-cjwv-66j6).
+
 ## [1.6.9] - Unreleased
 
 ### Changed
